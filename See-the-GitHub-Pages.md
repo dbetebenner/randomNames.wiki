@@ -3,3 +3,5 @@
         <img src="https://centerforassessment.github.io/public/GitHub_LOGO.svg" width="40%"/>
     </a>
 </p>
+
+{% octicon logo-github %}
