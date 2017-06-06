@@ -4,4 +4,4 @@
     </a>
 </p>
 
-{% octicon logo-github %}
+<%= octicon "logo-github" %>
